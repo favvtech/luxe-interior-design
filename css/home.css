@@ -49,6 +49,21 @@
   justify-content: center;
   padding: 2rem;
   text-align: center;
+  box-sizing: border-box;
+}
+
+@media (max-width: 767px) {
+  .hero-overlay {
+    padding: 1.25rem 1rem;
+  }
+  .hero-title {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+  .hero-subtitle {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
 }
 
 .hero-title {
@@ -336,6 +351,8 @@
   padding: 3rem 1.5rem;
   background: var(--surface);
   border-top: 1px solid var(--border);
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .cta-section h2 {

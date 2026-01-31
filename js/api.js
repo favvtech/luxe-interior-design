@@ -1,6 +1,13 @@
 /**
  * Fetch images from Unsplash API (client-side)
+ * Key can be set by config.js or by meta name="unsplash-access-key" (for GitHub Pages / static deploy)
  */
+(function () {
+  if (window.UNSPLASH_ACCESS_KEY) return;
+  var meta = document.querySelector('meta[name="unsplash-access-key"]');
+  window.UNSPLASH_ACCESS_KEY = meta ? (meta.getAttribute('content') || '').trim() : '';
+})();
+
 function getImages(query, count, page) {
   var key = window.UNSPLASH_ACCESS_KEY;
   if (!key) return Promise.resolve({ results: [], total: 0, total_pages: 0 });

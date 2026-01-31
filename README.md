@@ -19,6 +19,17 @@ Interior design website built with **HTML**, **CSS**, and **JavaScript** only. N
    - Double-click **index.html** or **dev.bat** (Windows) to open in your browser.
    - Or use any static file server (e.g. serve the project folder) so links and API work correctly.
 
+## GitHub Pages
+
+The site is set up so **images and assets** (CSS, JS, icons) resolve correctly when deployed to GitHub Pages (e.g. `https://username.github.io/luxe-interior-design/`). A small script in each page sets the base URL so relative paths work.
+
+For **Unsplash images** (hero, featured work, portfolio) to load on GitHub Pages, either:
+
+- Add your Unsplash key to the meta tag in each HTML file:  
+  `<meta name="unsplash-access-key" content="YOUR_KEY">`  
+  (You can do this manually or via a build step that injects the key.)
+- Or commit a `js/config.js` that sets `window.UNSPLASH_ACCESS_KEY` (the key will be public in the repo).
+
 ## Pages
 
 - **Home** – Hero carousel (Unsplash), Our Services, Why Choose Us, Featured Work, CTA

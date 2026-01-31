@@ -16,6 +16,7 @@ body {
 }
 .header-inner {
   max-width: 1200px;
+  width: 100%;
   margin: 0 auto;
   padding: 1rem 1.5rem;
   display: flex;
@@ -23,6 +24,7 @@ body {
   justify-content: space-between;
   position: relative;
   overflow: visible;
+  box-sizing: border-box;
 }
 .brand {
   display: flex;

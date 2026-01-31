@@ -204,9 +204,9 @@
     justify-content: center;
   }
 
-.footer-bottom {
-  flex-direction: column;
-  text-align: center;
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
   }
 
   .footer-social {

@@ -3,7 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    (function(){
+      var path = location.pathname;
+      var base = path.endsWith('/') ? path : path.substring(0, path.lastIndexOf('/') + 1);
+      if (base === '/') base = path + '/';
+      document.write('<base href="' + location.origin + base + '">');
+    })();
+  </script>
   <title>Services | LUXE INTERIOR | Lagos, Nigeria</title>
+  <meta name="unsplash-access-key" content="">
   <link rel="icon" type="image/svg+xml" href="images/brand-icon.svg">
   <link rel="stylesheet" href="css/global.css">
   <link rel="stylesheet" href="css/header.css">
