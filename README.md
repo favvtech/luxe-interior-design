@@ -1,0 +1,73 @@
+# LUXE INTERIOR | Lagos, Nigeria
+
+Interior design website built with **HTML**, **CSS**, and **JavaScript** only. No backend: Unsplash API and contact form (Formspree) are handled in the browser.
+
+## Tech stack
+
+- **HTML** – Structure (head, body, footer on every page)
+- **CSS** – Styling (organized in `css/` by section and page)
+- **JavaScript** – Unsplash API (client-side), nav (desktop + mobile hamburger with slide panel), carousel, FAQ accordion, contact form (Formspree), portfolio gallery
+
+## Setup
+
+1. **Copy config**
+   - Copy `js/config.example.js` to `js/config.js`.
+   - Add your Unsplash access key: get a free key at [unsplash.com/developers](https://unsplash.com/developers).
+   - Optional: add your Formspree form ID for the contact form: create a form at [formspree.io](https://formspree.io) and use the form ID from the action URL.
+
+2. **Open the site**
+   - Double-click **index.html** or **dev.bat** (Windows) to open in your browser.
+   - Or use any static file server (e.g. serve the project folder) so links and API work correctly.
+
+## Pages
+
+- **Home** – Hero carousel (Unsplash), Our Services, Why Choose Us, Featured Work, CTA
+- **Services** – Hero (changes on refresh), intro, 3 services, CTA
+- **Portfolio** – Hero, intro, category tabs, gallery from Unsplash, pagination
+- **About Us** – Hero, story, approach, values, CTA
+- **FAQs** – Hero, intro, accordion FAQ
+- **Contact Us** – Intro, contact info block, form (Formspree), live map (Lagos)
+
+## Layout
+
+- **Desktop:** 768px and above – full nav in header
+- **Mobile:** 767px and below – hamburger menu with slide-in panel
+- **Nav:** Services, Portfolio, About Us, FAQs, Contact Us (no Home link)
+- **Footer:** Two columns – brand, tagline, location; quick links, email; © 2026, Unsplash credit
+
+## File structure
+
+```
+├── index.html
+├── services.html
+├── portfolio.html
+├── about.html
+├── faqs.html
+├── contact.html
+├── dev.bat
+├── js/
+│   ├── config.js          # Your keys (copy from config.example.js, do not commit)
+│   ├── config.example.js
+│   ├── api.js             # Unsplash API (client-side fetch)
+│   ├── nav.js
+│   ├── home-hero.js
+│   ├── home-featured.js
+│   ├── page-hero.js
+│   ├── faq-accordion.js
+│   ├── form.js            # Formspree submit
+│   └── portfolio.js
+├── css/
+│   ├── global.css
+│   ├── header.css
+│   ├── footer.css
+│   ├── home.css
+│   ├── services.css
+│   ├── portfolio.css
+│   ├── about.css
+│   ├── faqs.css
+│   └── contact.css
+└── images/
+    └── brand-icon.svg
+```
+
+No inline styles or scripts; all code is in separate files. No Python or other languages.

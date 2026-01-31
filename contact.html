@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | LUXE INTERIOR | Lagos, Nigeria</title>
+  <link rel="icon" type="image/svg+xml" href="images/brand-icon.svg">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/back-to-top.css">
+  <link rel="stylesheet" href="css/page-hero.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="images/brand-icon.svg" alt="" class="brand-icon" width="12" height="12">
+        LUXE INTERIOR
+      </a>
+      <nav class="nav-desktop" aria-label="Main">
+        <ul>
+          <li class="nav-dropdown">
+            <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">Services</button>
+            <ul class="nav-dropdown-menu">
+              <li><a href="services.html?type=residential">Residential</a></li>
+              <li><a href="services.html?type=commercial">Commercial</a></li>
+              <li><a href="services.html?type=hospitality">Hospitality</a></li>
+            </ul>
+          </li>
+          <li class="nav-dropdown">
+            <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">Portfolio</button>
+            <ul class="nav-dropdown-menu">
+              <li><a href="portfolio.html?type=residential">Residential</a></li>
+              <li><a href="portfolio.html?type=commercial">Commercial</a></li>
+              <li><a href="portfolio.html?type=hospitality">Hospitality</a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="faqs.html">FAQs</a></li>
+          <li><a href="contact.html" class="btn-contact">Contact Us</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-panel">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+  <div class="nav-panel-overlay" id="nav-panel-overlay" aria-hidden="true"></div>
+  <nav class="nav-panel" id="nav-panel" aria-label="Mobile menu">
+    <ul>
+      <li class="nav-dropdown">
+        <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">Services</button>
+        <ul class="nav-dropdown-menu">
+          <li><a href="services.html?type=residential">Residential</a></li>
+          <li><a href="services.html?type=commercial">Commercial</a></li>
+          <li><a href="services.html?type=hospitality">Hospitality</a></li>
+        </ul>
+      </li>
+      <li class="nav-dropdown">
+        <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">Portfolio</button>
+        <ul class="nav-dropdown-menu">
+          <li><a href="portfolio.html?type=residential">Residential</a></li>
+          <li><a href="portfolio.html?type=commercial">Commercial</a></li>
+          <li><a href="portfolio.html?type=hospitality">Hospitality</a></li>
+        </ul>
+      </li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="faqs.html">FAQs</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-placeholder">Loading…</div>
+      <img src="" alt="" class="hidden" style="display: none;">
+      <div class="page-hero-overlay">
+        <h1 class="page-hero-title">Contact Us</h1>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <h2>Get in Touch</h2>
+      <p class="contact-intro">
+        Tell us about your space and goals. We will get back to you within 24 hours. Based in Lagos, serving all of Nigeria.
+      </p>
+      <div class="contact-info-block">
+        <p class="contact-info-line"><strong>Location</strong> Based in Lagos. Serving clients across all Nigerian cities.</p>
+        <p class="contact-info-line">Email: <a href="mailto:hello@luxeinterior.ng">hello@luxeinterior.ng</a></p>
+        <p class="contact-info-line">WhatsApp: <a href="https://wa.me/2348000000000" target="_blank" rel="noopener noreferrer">+234 800 000 0000</a></p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-form-wrap">
+          <form id="contact-form" class="contact-form" action="#" method="post">
+            <label for="contact-name">Name</label>
+            <input type="text" id="contact-name" name="name" required pattern="[A-Za-z\s]+" title="Letters and spaces only" autocomplete="name">
+            <label for="contact-phone">Phone number</label>
+            <div class="phone-input-wrap">
+              <select id="contact-phone-code" name="phone_code" aria-label="Country code" title="Country code">
+                <option value="+234" selected>Nigeria +234</option>
+                <option value="+233">Ghana +233</option>
+                <option value="+254">Kenya +254</option>
+                <option value="+27">South Africa +27</option>
+                <option value="+1">USA/Canada +1</option>
+                <option value="+44">UK +44</option>
+                <option value="+33">France +33</option>
+                <option value="+49">Germany +49</option>
+                <option value="+971">UAE +971</option>
+                <option value="+91">India +91</option>
+                <option value="+86">China +86</option>
+                <option value="+81">Japan +81</option>
+                <option value="+61">Australia +61</option>
+              </select>
+              <input type="tel" id="contact-phone" name="phone" required inputmode="numeric" pattern="[0-9]{8,15}" title="Digits only, 8–15 digits" autocomplete="tel-national">
+            </div>
+            <label for="contact-email">Email <span class="optional-label">(optional)</span></label>
+            <input type="email" id="contact-email" name="email">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" required></textarea>
+            <button type="submit" class="btn-submit">Send message</button>
+            <p id="form-message" class="form-message" role="status"></p>
+          </form>
+        </div>
+        <div class="map-wrap">
+          <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=3.35%2C6.42%2C3.47%2C6.55&layer=mapnik&marker=6.4541%2C3.3947" title="Lagos, Nigeria map" width="100%" height="100%"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <a href="index.html" class="footer-brand">
+          <img src="images/brand-icon.svg" alt="" class="brand-icon" width="10" height="10">
+          LUXE INTERIOR
+        </a>
+        <p class="footer-tagline">Interior design and project management for homes and offices across Nigeria.</p>
+        <div class="footer-address"><strong>Location</strong> Based in Lagos, Nigeria. Serving clients across all Nigerian cities.</div>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-links-title">Quick links</h3>
+        <ul class="footer-links-list">
+          <li><a href="services.html?type=residential">Services</a></li>
+          <li><a href="portfolio.html?type=residential">Portfolio</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="faqs.html">FAQs</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <p class="footer-contact-line">Email: <a href="mailto:hello@luxeinterior.ng">hello@luxeinterior.ng</a></p>
+      </div>
+      <div class="footer-social">
+        <span class="footer-social-title">Follow us</span>
+        <div class="footer-social-links">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z"/></svg></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z"/></svg></a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="https://wa.me/2348000000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 LUXE INTERIOR. All rights reserved. Lagos, Nigeria.</p>
+        <p class="footer-credits">Images from <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/page-hero.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/back-to-top.js"></script>
+</body>
+</html>

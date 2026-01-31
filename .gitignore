@@ -1,0 +1,17 @@
+# Dependencies
+node_modules
+
+# Build
+dist
+.vite
+
+# Local env and API keys
+.env
+.env.local
+.env.*.local
+js/config.js
+
+# Editor
+.vscode
+.idea
+*.log
