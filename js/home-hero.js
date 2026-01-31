@@ -32,7 +32,13 @@
   }
 
   function buildSlides(results) {
-    if (!results || results.length === 0) return;
+    if (!results || results.length === 0) {
+      if (placeholder) {
+        placeholder.textContent = 'Add your Unsplash key in the page meta tag or js/config.js to show images.';
+        placeholder.classList.remove('hidden');
+      }
+      return;
+    }
     container.innerHTML = '';
     results.forEach(function (photo) {
       var slide = document.createElement('div');
@@ -51,7 +57,16 @@
   }
 
   if (typeof getHeroCarouselImages === 'undefined') {
-    if (placeholder) placeholder.textContent = 'Enable the server to load images.';
+    if (placeholder) placeholder.textContent = 'Add your Unsplash key in the page meta tag or js/config.js to show images.';
+    return;
+  }
+
+  var key = window.UNSPLASH_ACCESS_KEY;
+  if (!key || !String(key).trim()) {
+    if (placeholder) {
+      placeholder.textContent = 'Add your Unsplash key in the page meta tag or js/config.js to show images.';
+      placeholder.classList.remove('hidden');
+    }
     return;
   }
 

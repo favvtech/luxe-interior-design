@@ -6,14 +6,26 @@
   var container = document.getElementById('featured-work-grid');
   if (!container) return;
 
+  var key = window.UNSPLASH_ACCESS_KEY;
+  var noKey = !key || !String(key).trim();
+  var msg = '<div class="featured-placeholder featured-placeholder-span">Add your Unsplash key in the page meta tag or js/config.js to show images.</div>';
+
   if (typeof getImages === 'undefined') {
-    container.innerHTML = '<div class="featured-placeholder featured-placeholder-span">Enable config.js with your Unsplash key to show images.</div>';
+    container.innerHTML = msg;
+    return;
+  }
+  if (noKey) {
+    container.innerHTML = msg;
     return;
   }
 
   getImages('interior design', 4, 1)
     .then(function (data) {
       var results = data.results || [];
+      if (!results || results.length === 0) {
+        container.innerHTML = '<div class="featured-placeholder featured-placeholder-span">Add your Unsplash key in the page meta tag or js/config.js to show images.</div>';
+        return;
+      }
       container.innerHTML = '';
       results.forEach(function (photo) {
         var card = document.createElement('div');
