@@ -39,6 +39,22 @@ For **Unsplash images** (hero, featured work, portfolio) to load on GitHub Pages
 - **FAQs** – Hero, intro, accordion FAQ
 - **Contact Us** – Intro, contact info block, form (Formspree), live map (Lagos)
 
+## Typography (fonts)
+
+The site uses **system fonts** only. No custom or web fonts are loaded.
+
+| Use            | Font stack |
+|----------------|------------|
+| **Body & UI**  | `system-ui`, `-apple-system`, `sans-serif` |
+
+- **system-ui** – Native system UI font (e.g. Segoe UI on Windows, San Francisco on Apple).
+- **-apple-system** – Apple system font (San Francisco on macOS/iOS); fallback before generic sans-serif.
+- **sans-serif** – Generic fallback when the above are not available.
+
+**Where it’s set:** `css/global.css` on `body`. Buttons and form inputs use `font-family: inherit` so they match the body.
+
+No Google Fonts, Adobe Fonts, or other external font files are used.
+
 ## Layout
 
 - **Desktop:** 768px and above – full nav in header
